@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "architecture-automatismes",
+    "titre": "Architecture d'automatismes et listes de points",
+    "resume": "De l'étude du CCTP au synoptique d'architecture, à la liste de points et à l'analyse fonctionnelle.",
+    "tags": [
+      "Études",
+      "Automatismes"
+    ],
+    "annee": 2024,
+    "technos": [
+      "CCTP",
+      "Synoptiques",
+      "Listes de points",
+      "Analyse fonctionnelle"
+    ],
+    "image": "/images/projets/architecture-automatismes.svg",
+    "imageAlt": "Illustration d'un synoptique d'architecture d'automatismes",
+    "contexte": "Chez AGB, chaque projet de régulation commence par l'étude du cahier des charges (CCTP) pour définir ce que l'installation doit superviser et piloter.",
+    "realisations": [
+      "Étude des CCTP",
+      "Élaboration des synoptiques d'architecture",
+      "Réalisation des listes de points",
+      "Conception des analyses fonctionnelles"
+    ],
+    "resultat": "Un dossier d'études clair, qui sert de base au choix du matériel et à la programmation."
+  },
+  {
+    "slug": "automates-raccordement",
+    "titre": "Sélection d'automates et schémas de raccordement API",
+    "resume": "Choix des automates adaptés au projet et réalisation des schémas de raccordement.",
+    "tags": [
+      "Études",
+      "Automatismes"
+    ],
+    "annee": 2024,
+    "technos": [
+      "Automates (API)",
+      "Schémas de raccordement",
+      "Devis"
+    ],
+    "image": "/images/projets/automates-raccordement.svg",
+    "imageAlt": "Illustration d'un automate et de ses raccordements",
+    "contexte": "Une fois l'architecture définie, il faut choisir les automates et décrire précisément leur câblage pour le chantier.",
+    "realisations": [
+      "Sélection des automates",
+      "Réalisation des schémas de raccordement API",
+      "Réalisation de devis et de factures"
+    ],
+    "resultat": "Des schémas exploitables par les équipes de câblage et un chiffrage cohérent."
+  },
+  {
+    "slug": "mises-en-service",
+    "titre": "Mises en service, tests et programmation",
+    "resume": "Autocontrôle, tests de communication sur site et programmation d'automates et de régulateurs.",
+    "tags": [
+      "Terrain",
+      "Régulation"
+    ],
+    "annee": 2024,
+    "technos": [
+      "Programmation",
+      "Tests de communication",
+      "Autocontrôle"
+    ],
+    "image": "/images/projets/mises-en-service.svg",
+    "imageAlt": "Illustration d'un ordinateur relié à un régulateur",
+    "contexte": "Sur site, l'installation doit être vérifiée et programmée avant d'être remise au client.",
+    "realisations": [
+      "Préparation des fiches d'autocontrôle et mise en œuvre",
+      "Planification et assistance aux mises en service",
+      "Tests de communication sur site",
+      "Programmation d'automates et de régulateurs"
+    ],
+    "resultat": "Des installations mises en service et contrôlées, prêtes à être exploitées."
+  },
+  {
+    "slug": "electricite-terrain",
+    "titre": "Électricité sur chantier",
+    "resume": "Installation d'appareillages, passages de câbles, pose de caméras et dépannages.",
+    "tags": [
+      "Terrain",
+      "Électricité"
+    ],
+    "annee": 2022,
+    "technos": [
+      "Appareillages",
+      "Câblage",
+      "Caméras",
+      "Dépannage"
+    ],
+    "image": "/images/projets/electricite-terrain.svg",
+    "imageAlt": "Illustration d'une installation électrique",
+    "contexte": "Électricien chez Sebastelec (2022-2023) et chez TOURNE et VIS (CDD, été 2021), chez des particuliers et des professionnels.",
+    "realisations": [
+      "Installation de luminaires, prises de courant et interrupteurs",
+      "Création de conduits, passages de câbles et pose de moulures",
+      "Passage de câbles et pose de caméras",
+      "Dépannages électriques"
+    ],
+    "resultat": "Une solide expérience du terrain, utile pour concevoir des études réalistes."
+  }
+]

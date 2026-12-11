@@ -1,0 +1,37 @@
+{
+  "nom": "Raffaele De Cicco",
+  "titre": "Assistant chargé d'études électricité, automatismes & régulation",
+  "accroche": "De l'électricité sur chantier aux automatismes et à la régulation du bâtiment : je conçois des architectures, je programme des automates et j'accompagne les mises en service.",
+  "github": "",
+  "linkedin": "",
+  "email": "",
+  "disponibilite": "Master Smart & Green Building 2025-2027 · Recherche d'alternance en M2 à partir de septembre 2026",
+  "sousTitre": "Chargé d'études automatismes & régulation · Futur manager Smart & Green Building · Paris",
+  "cv": "/cv-raffaele-de-cicco.pdf",
+  "apropos": [
+    "Mon parcours commence sur le terrain. Après un CAP électricien et un Bac Pro MELEC, je travaille comme électricien chez TOURNE et VIS (CDD, été 2021), puis chez Sebastelec (2022-2023) : installation de luminaires et d'appareillages, passages de câbles, pose de caméras et dépannages.",
+    "Depuis septembre 2023, je suis assistant chargé d'études électricité, automatismes et régulation chez AGB. J'étudie les CCTP, je conçois des synoptiques d'architecture, des listes de points et des analyses fonctionnelles, je sélectionne les automates et je réalise les schémas de raccordement API. Je prépare aussi l'autocontrôle et les mises en service, je fais les tests de communication sur site et je programme automates et régulateurs.",
+    "En parallèle, après un BTS électrotechnique et une licence Energy Manager au lycée Raspail, je prépare le Master Smart & Green Building (2025-2027). Mon objectif : relier l'électricité, les automatismes et la performance énergétique des bâtiments."
+  ],
+  "habilitations": [
+    "Habilitation électrique BE (2021)",
+    "Certification raccordeur fibre optique (2020)",
+    "Permis B (2022)"
+  ],
+  "qualites": [],
+  "langues": [
+    {
+      "langue": "Italien",
+      "niveau": "bilingue"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "niveau correct"
+    },
+    {
+      "langue": "Espagnol",
+      "niveau": "niveau correct"
+    }
+  ],
+  "interets": []
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "groupe": "Études automatismes & régulation",
+    "items": [
+      {
+        "nom": "Analyse de CCTP",
+        "niveau": 3
+      },
+      {
+        "nom": "Synoptiques d'architecture",
+        "niveau": 3
+      },
+      {
+        "nom": "Listes de points, analyses fonctionnelles",
+        "niveau": 3
+      },
+      {
+        "nom": "Sélection d'automates, schémas de raccordement API",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "groupe": "Mise en service & programmation",
+    "items": [
+      {
+        "nom": "Programmation d'automates et de régulateurs",
+        "niveau": 2
+      },
+      {
+        "nom": "Tests de communication sur site",
+        "niveau": 2
+      },
+      {
+        "nom": "Autocontrôle et assistance aux mises en service",
+        "niveau": 2
+      },
+      {
+        "nom": "Devis et factures",
+        "niveau": 2
+      }
+    ]
+  },
+  {
+    "groupe": "Électricité terrain",
+    "items": [
+      {
+        "nom": "Installation d'appareillages et de luminaires",
+        "niveau": 3
+      },
+      {
+        "nom": "Dépannage électrique",
+        "niveau": 3
+      },
+      {
+        "nom": "Passage de câbles, conduits, moulures",
+        "niveau": 3
+      },
+      {
+        "nom": "Vidéosurveillance, fibre optique",
+        "niveau": 2
+      }
+    ]
+  }
+]

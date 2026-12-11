@@ -1,0 +1,58 @@
+[
+  {
+    "periode": "2025 – 2027",
+    "type": "formation",
+    "titre": "Master Smart & Green Building",
+    "organisme": "ESIEE-IT",
+    "description": "Recherche d'une alternance en M2 à partir de septembre 2026."
+  },
+  {
+    "periode": "Depuis sept. 2023",
+    "type": "experience",
+    "titre": "Assistant chargé d'études électricité, automatismes et régulation",
+    "organisme": "AGB",
+    "description": "Étude de CCTP, synoptiques d'architecture, listes de points, sélection d'automates, schémas de raccordement API, analyses fonctionnelles ; autocontrôle et mises en service ; devis et factures ; tests de communication et programmation d'automates et de régulateurs."
+  },
+  {
+    "periode": "2024 – 2025",
+    "type": "formation",
+    "titre": "Licence Energy Manager",
+    "organisme": "Lycée Raspail",
+    "description": "Management de l'énergie dans le bâtiment."
+  },
+  {
+    "periode": "2022 – 2024",
+    "type": "formation",
+    "titre": "BTS Électrotechnique",
+    "organisme": "Lycée Raspail",
+    "description": "Les bases de l'électrotechnique, en parallèle de l'expérience terrain."
+  },
+  {
+    "periode": "2022 – 2023",
+    "type": "experience",
+    "titre": "Électricien",
+    "organisme": "Sebastelec",
+    "description": "Installation de luminaires, prises de courant et interrupteurs ; dépannages électriques ; passage de câbles et pose de caméras ; pose de moulures."
+  },
+  {
+    "periode": "2021 – 2022",
+    "type": "formation",
+    "titre": "Bac Pro MELEC",
+    "organisme": "Lycée Gaston Bachelard",
+    "description": "Métiers de l'Électricité et de ses Environnements Connectés."
+  },
+  {
+    "periode": "Été 2021",
+    "type": "experience",
+    "titre": "Électricien (CDD)",
+    "organisme": "TOURNE et VIS",
+    "description": "Création de conduits électriques, passages de câbles et branchement d'appareillages chez des particuliers ; pose d'appliques, prises et interrupteurs."
+  },
+  {
+    "periode": "2020 – 2021",
+    "type": "formation",
+    "titre": "CAP Électricien",
+    "organisme": "Lycée Marcel Deprez",
+    "description": "Premier diplôme du métier, complété par la certification de raccordeur fibre optique (2020)."
+  }
+]
